@@ -34,6 +34,7 @@
       - [ ] Pandas: [Enhancing Performance](https://pandas.pydata.org/pandas-docs/stable/user_guide/enhancingperf.html)
 
 # Memory-efficient Programming
+- [ ] Presentation on Generators: [Python_Generators.pdf](https://github.com/ilianOptrel/readingLog/files/9102004/Python_Generators.pdf)
 - [ ] Towards Data Science article: [Python Generators](https://towardsdatascience.com/how-to-work-with-python-generators-d30d8d0af7fa)
    - Learnings
       - You can call yield multiple times within a function (in contrast to the return statement)
