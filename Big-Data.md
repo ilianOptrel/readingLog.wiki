@@ -16,10 +16,18 @@
       - [x] [Dat](https://docs.datproject.org/docs/intro) VCS for bit data
 
 - [x] Medium article: [17 Strategies for Dealing with Data, Big Data, and Even Bigger Data](https://towardsdatascience.com/17-strategies-for-dealing-with-data-big-data-and-even-bigger-data-283426c7d260)
-   - Learnings
+   - Any size
       - Avoid nested loops
       - Use list comprehensions
       - In pandas, use built-in vectorized functions
+   - Millions of rows
+      - Explore subsets of your data
+      - Use `usecols`
+      - [Use `dtypes` efficiently](https://pandas.pydata.org/pandas-docs/stable/user_guide/scale.html#use-efficient-datatypes)
+      - Parallelize model training in scikit-learn
+      - [Save pandas DataFrames in feather or pickle](https://mobile.twitter.com/marskar/status/1296833212568735751)
+      - Use `ps.eval`
+   - Tens of millions of rows: read yourself
    - Linked articles:
       - [ ] Skerritt article: [Big O Notation](https://skerritt.blog/big-o/)
       - [ ] StackAbuse article: [Algorithm Analysis](https://stackabuse.com/big-o-notation-and-algorithm-analysis-with-python-examples/)
