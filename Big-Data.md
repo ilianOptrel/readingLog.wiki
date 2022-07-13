@@ -12,9 +12,8 @@
    9. Don’t download the data
    10. Start early
    11. Get help
-   - Linked articles:
-      - [ ] 
-      - [ ] 
+   - Linked articles & tools:
+      - [x] [Dat](https://docs.datproject.org/docs/intro) VCS for bit data
 
 - [x] Medium article: [17 Strategies for Dealing with Data, Big Data, and Even Bigger Data](https://towardsdatascience.com/17-strategies-for-dealing-with-data-big-data-and-even-bigger-data-283426c7d260)
    - Learnings
