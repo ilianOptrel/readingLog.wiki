@@ -11,7 +11,10 @@
    8. Capture your environment
    9. Don’t download the data
    10. Start early
-   11. Get help 
+   11. Get help
+   - Linked articles:
+      - [ ] Skerritt article: [Big O Notation](https://skerritt.blog/big-o/)
+      - [ ] StackAbuse article: [Algorithm Analysis](https://stackabuse.com/big-o-notation-and-algorithm-analysis-with-python-examples/)
 
 - [x] Medium article: [17 Strategies for Dealing with Data, Big Data, and Even Bigger Data](https://towardsdatascience.com/17-strategies-for-dealing-with-data-big-data-and-even-bigger-data-283426c7d260)
    - Avoid nested loops
