@@ -31,6 +31,7 @@
    - Linked articles:
       - [ ] Skerritt article: [Big O Notation](https://skerritt.blog/big-o/)
       - [ ] StackAbuse article: [Algorithm Analysis](https://stackabuse.com/big-o-notation-and-algorithm-analysis-with-python-examples/)
+      - [ ] Pandas Article: [Enhancing Performance](https://pandas.pydata.org/pandas-docs/stable/user_guide/enhancingperf.html)
 
 # Time-efficient Programming
    - [ ] Skerritt article: [Big O Notation](https://skerritt.blog/big-o/)
