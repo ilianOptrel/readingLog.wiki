@@ -1,5 +1,6 @@
 # General Guidelines
 
+- Collection of very useful slides: [David Beaz](http://www.dabeaz.com/tutorials.html)
 - [x] Nature: [Eleven tips for working with large data sets](https://www.nature.com/articles/d41586-020-00062-z)
    1. Cherish your data
    2. Visualize the information
