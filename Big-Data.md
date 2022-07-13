@@ -37,4 +37,5 @@
 - [ ] Towards Data Science article: [Python Generators](https://towardsdatascience.com/how-to-work-with-python-generators-d30d8d0af7fa)
    - Learnings
       - You can call yield multiple times within a function (in contrast to the return statement)
+      - Generator expression: `soun : Iterator[tuple[int, float]] = ((i, i**0.5) for i in range(100) if i % 2)`
 - [ ] Towards Data Science: [Generator Classes](https://towardsdatascience.com/how-to-write-awesome-python-classes-f2e1f05e51a9)
