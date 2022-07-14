@@ -35,6 +35,8 @@
       - [ ] Pandas: [Enhancing Performance](https://pandas.pydata.org/pandas-docs/stable/user_guide/enhancingperf.html)
 
 # Pythonic Programming
+- [x] Stackoverflow: [Pythonic](https://stackoverflow.com/questions/25011078/what-does-pythonic-mean)
+   - `import this`
 - [x] Towards Data Science: [magic/dunder functions](https://towardsdatascience.com/how-to-write-awesome-python-classes-f2e1f05e51a9)
 
 
