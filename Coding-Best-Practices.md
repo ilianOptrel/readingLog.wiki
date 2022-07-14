@@ -1,4 +1,6 @@
 - [X] Stackoverflow: [Global Variables](https://stackoverflow.com/questions/59330578/how-to-avoid-using-global-variables)
+   - [DRY](https://en.wikipedia.org/wiki/Don%27t_repeat_yourself)
+   - [SOLID](https://en.wikipedia.org/wiki/SOLID)
    - Ideally, functions are written to be pure and idempotent; that is, they don't modify global state and produce the same result when called multiple times.
    - So, no *in-place* functions where the input is modified (instead of returning a new object)
    - Single-responsibility principle: Every module, class or function in a computer program should have responsibility over a single part of that program's functionality, and it should encapsulate that part.
