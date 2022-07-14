@@ -34,13 +34,17 @@
       - [ ] StackAbuse: [Algorithm Analysis](https://stackabuse.com/big-o-notation-and-algorithm-analysis-with-python-examples/)
       - [ ] Pandas: [Enhancing Performance](https://pandas.pydata.org/pandas-docs/stable/user_guide/enhancingperf.html)
 
+# Pythonic Programming
+- [x] Towards Data Science: [magic/dunder functions](https://towardsdatascience.com/how-to-write-awesome-python-classes-f2e1f05e51a9)
+
+
 # Memory-efficient Programming
+- [x] Stackoverflow: [Yield](https://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do?rq=1)
 - [ ] Presentation on Generators: [Python_Generators.pdf](https://github.com/ilianOptrel/readingLog/files/9102004/Python_Generators.pdf)
 - [ ] Towards Data Science article: [Python Generators](https://towardsdatascience.com/how-to-work-with-python-generators-d30d8d0af7fa)
    - Learnings
       - You can call yield multiple times within a function (in contrast to the return statement)
       - Generator expression: `soun : Iterator[tuple[int, float]] = ((i, i**0.5) for i in range(100) if i % 2)`
-- [ ] Towards Data Science: [Generator Classes](https://towardsdatascience.com/how-to-write-awesome-python-classes-f2e1f05e51a9)
 
 # Version Control
 - [x] DVC: [Tutorial](https://dvc.org/doc/use-cases/versioning-data-and-model-files/tutorial)
