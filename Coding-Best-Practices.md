@@ -1,0 +1,18 @@
+- [X] Stackoverflow: [Global Variables](https://stackoverflow.com/questions/59330578/how-to-avoid-using-global-variables)
+   - Ideally, functions are written to be pure and idempotent; that is, they don't modify global state and produce the same result when called multiple times.
+   - So, no *in-place* functions where the input is modified (instead of returning a new object)
+   - Single-responsibility principle: Every module, class or function in a computer program should have responsibility over a single part of that program's functionality, and it should encapsulate that part.
+   - side effects: function modifies some state variable value(s) outside its local environment
+      - modifying a non-local variable
+      - modifying a static local variable
+      - modifying a mutable argument passed by reference
+      - performing I/O
+      - calling other functions with side-effects
+   - pure function (analogue of mathematical function)
+      - no side-effects
+      - identical output for identical input
+   - idempotent function
+   - An *in-place* algorithm is impure and non-idempotent, but if the state that it modifies is limited to its parameter(s) and its documentation and return value (usually None) support this, the behavior is predictable and comprehensible.
+- Advice:
+   - don't print in functions
+   - don't hardcode values in functions -> makes them single-purpose
