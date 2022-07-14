@@ -37,6 +37,7 @@
 # Pythonic Programming
 - [x] Stackoverflow: [Pythonic](https://stackoverflow.com/questions/25011078/what-does-pythonic-mean)
    - `import this`
+- [ ] Towards Data Science: [10 intermediate topics](https://towardsdatascience.com/10-topics-python-intermediate-programmer-should-know-3c865e8533d6)
 - [x] Towards Data Science: [magic/dunder functions](https://towardsdatascience.com/how-to-write-awesome-python-classes-f2e1f05e51a9)
 
 
