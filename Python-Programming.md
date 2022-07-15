@@ -2,8 +2,10 @@
 - [The Hitchhiker's Guide to Python](https://docs.python-guide.org/)
 
 # IDEs
-- [ ] RealPython: [SublimeText](https://realpython.com/setting-up-sublime-text-3-for-full-stack-python-development/)
+- [x] RealPython: [SublimeText](https://realpython.com/setting-up-sublime-text-3-for-full-stack-python-development/)
    - In today’s world of HTML5 and mobile development, JavaScript is literally everywhere. EVERYWHERE. Python coupled with a framework such as [Django](https://realpython.com/get-started-with-django-1/) or Flask is not enough.
+   - [ ] [Some plugins](https://codingnomads.co/blog/learn-to-code/customizing-sublime-text-for-python/)
+   - [ ] chek out linter
 - [ ] RealPython: [An Effective Python Environment: Making Yourself at Home](https://realpython.com/effective-python-environment/)
 - [ ] RealPython: [Vim and Python](https://realpython.com/vim-and-python-a-match-made-in-heaven/)
 
