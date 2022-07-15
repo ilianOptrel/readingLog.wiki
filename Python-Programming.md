@@ -3,6 +3,7 @@
 
 # IDE's
 - [ ] RealPython: [SublimeText](https://realpython.com/setting-up-sublime-text-3-for-full-stack-python-development/)
+   - In today’s world of HTML5 and mobile development, JavaScript is literally everywhere. EVERYWHERE. Python coupled with a framework such as [Django](https://realpython.com/get-started-with-django-1/) or Flask is not enough.
 - [ ] RealPython: [An Effective Python Environment: Making Yourself at Home](https://realpython.com/effective-python-environment/)
 
 # Pythonic Programming
