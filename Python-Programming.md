@@ -6,6 +6,7 @@
    - In today’s world of HTML5 and mobile development, JavaScript is literally everywhere. EVERYWHERE. Python coupled with a framework such as [Django](https://realpython.com/get-started-with-django-1/) or Flask is not enough.
    - [ ] [Some plugins](https://codingnomads.co/blog/learn-to-code/customizing-sublime-text-for-python/)
    - [ ] chek out linter
+   - [ ] set up run on sublime text
 - [ ] RealPython: [An Effective Python Environment: Making Yourself at Home](https://realpython.com/effective-python-environment/)
 - [ ] RealPython: [Vim and Python](https://realpython.com/vim-and-python-a-match-made-in-heaven/)
 
