@@ -44,7 +44,7 @@
       - Generator expression: `soun : Iterator[tuple[int, float]] = ((i, i**0.5) for i in range(100) if i % 2)`
 
 # SQL
-- RealPython: [SQL Libraries](https://realpython.com/python-sql-libraries/)
+- [ ] RealPython: [SQL Libraries](https://realpython.com/python-sql-libraries/)
 
 # Version Control
 - [x] DVC: [Tutorial](https://dvc.org/doc/use-cases/versioning-data-and-model-files/tutorial)
