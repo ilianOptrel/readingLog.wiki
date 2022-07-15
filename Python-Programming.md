@@ -1,10 +1,11 @@
 # Links & Resources
 - [The Hitchhiker's Guide to Python](https://docs.python-guide.org/)
 
-# IDE's
+# IDEs
 - [ ] RealPython: [SublimeText](https://realpython.com/setting-up-sublime-text-3-for-full-stack-python-development/)
    - In today’s world of HTML5 and mobile development, JavaScript is literally everywhere. EVERYWHERE. Python coupled with a framework such as [Django](https://realpython.com/get-started-with-django-1/) or Flask is not enough.
 - [ ] RealPython: [An Effective Python Environment: Making Yourself at Home](https://realpython.com/effective-python-environment/)
+- [ ] RealPython: [Vim and Python](https://realpython.com/vim-and-python-a-match-made-in-heaven/)
 
 # Pythonic Programming
 - [x] Stackoverflow: [Pythonic](https://stackoverflow.com/questions/25011078/what-does-pythonic-mean)
