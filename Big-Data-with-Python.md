@@ -35,13 +35,15 @@
       - [ ] Pandas: [Enhancing Performance](https://pandas.pydata.org/pandas-docs/stable/user_guide/enhancingperf.html)
 
 
-# Memory-efficient Programming
+# Memory-efficient Programming: Generators
 - [x] Stackoverflow: [Yield](https://stackoverflow.com/questions/231767/what-does-the-yield-keyword-do?rq=1)
 - [ ] Presentation on Generators: [Python_Generators.pdf](https://github.com/ilianOptrel/readingLog/files/9102004/Python_Generators.pdf)
-- [ ] Towards Data Science article: [Python Generators](https://towardsdatascience.com/how-to-work-with-python-generators-d30d8d0af7fa)
+- [ ] Towards Data Science: [Python Generators](https://towardsdatascience.com/how-to-work-with-python-generators-d30d8d0af7fa)
    - Learnings
       - You can call yield multiple times within a function (in contrast to the return statement)
       - Generator expression: `soun : Iterator[tuple[int, float]] = ((i, i**0.5) for i in range(100) if i % 2)`
+- [ ] Towards Data Science: [Implementing a Data Pipeline](https://towardsdatascience.com/implementing-a-data-pipeline-by-chaining-python-iterators-b5887c2f0ec6)
+- [ ] Medium: [Building a Data Pipeline](https://medium.com/analytics-vidhya/building-a-data-pipeline-with-python-generators-a80a4d19019e)
 
 # SQL
 - [ ] RealPython: [SQL Libraries](https://realpython.com/python-sql-libraries/)
