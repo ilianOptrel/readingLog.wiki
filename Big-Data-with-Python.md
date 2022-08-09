@@ -45,6 +45,7 @@
 - [x] Towards Data Science: [Implementing a Data Pipeline](https://towardsdatascience.com/implementing-a-data-pipeline-by-chaining-python-iterators-b5887c2f0ec6)
    - A gotcha that hit me, and you should pay attention to, is that if you exhaust the iterator in an intermediate transformation, for instance if you write something like list(items), then all the items will be loaded into memory at that spot. 
 - [ ] Medium: [Building a Data Pipeline](https://medium.com/analytics-vidhya/building-a-data-pipeline-with-python-generators-a80a4d19019e)
+- [ ] Medium: [Data Processing Pipelines](https://betterprogramming.pub/3-data-processing-pipelines-you-can-build-with-python-generators-dc0d2019b177)
 
 # SQL
 - [ ] RealPython: [SQL Libraries](https://realpython.com/python-sql-libraries/)
