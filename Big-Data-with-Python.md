@@ -42,7 +42,8 @@
    - Learnings
       - You can call yield multiple times within a function (in contrast to the return statement)
       - Generator expression: `soun : Iterator[tuple[int, float]] = ((i, i**0.5) for i in range(100) if i % 2)`
-- [ ] Towards Data Science: [Implementing a Data Pipeline](https://towardsdatascience.com/implementing-a-data-pipeline-by-chaining-python-iterators-b5887c2f0ec6)
+- [x] Towards Data Science: [Implementing a Data Pipeline](https://towardsdatascience.com/implementing-a-data-pipeline-by-chaining-python-iterators-b5887c2f0ec6)
+   - A gotcha that hit me, and you should pay attention to, is that if you exhaust the iterator in an intermediate transformation, for instance if you write something like list(items), then all the items will be loaded into memory at that spot. 
 - [ ] Medium: [Building a Data Pipeline](https://medium.com/analytics-vidhya/building-a-data-pipeline-with-python-generators-a80a4d19019e)
 
 # SQL
