@@ -50,5 +50,7 @@
 # SQL
 - [ ] RealPython: [SQL Libraries](https://realpython.com/python-sql-libraries/)
 
-# Version Control
-- [x] DVC: [Tutorial](https://dvc.org/doc/use-cases/versioning-data-and-model-files/tutorial)
+# Data management
+- [ ] DVC: [Data Version Control](https://dvc.org/doc/use-cases/versioning-data-and-model-files/tutorial)
+- [x] Kedro: [Layered Data-engineering](https://kedro.readthedocs.io/en/stable/faq/faq.html#what-is-data-engineering-convention)
+- [ ] Medium: [The importance of layered thinking in data engineering](https://towardsdatascience.com/the-importance-of-layered-thinking-in-data-engineering-a09f685edc71)
