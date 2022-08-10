@@ -1,3 +1,4 @@
+- [ ] [MLOps](https://ml-ops.org/)
 - [ ] [Twelve-Factor App](https://12factor.net/)
 - [ ] Project Structure: [Cookiecutter](https://drivendata.github.io/cookiecutter-data-science/#cookiecutter-data-science)
 - [X] Stackoverflow: [Global Variables](https://stackoverflow.com/questions/59330578/how-to-avoid-using-global-variables)
