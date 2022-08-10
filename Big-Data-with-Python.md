@@ -55,4 +55,4 @@
    - DVC vs. MLflow
 - [ ] DVC: [Data Version Control](https://dvc.org/doc/use-cases/versioning-data-and-model-files/tutorial)
 - [x] Kedro: [Layered Data-engineering](https://kedro.readthedocs.io/en/stable/faq/faq.html#what-is-data-engineering-convention)
-- [ ] Medium: [The importance of layered thinking in data engineering](https://towardsdatascience.com/the-importance-of-layered-thinking-in-data-engineering-a09f685edc71)
+- [x] Medium: [The importance of layered thinking in data engineering](https://towardsdatascience.com/the-importance-of-layered-thinking-in-data-engineering-a09f685edc71)
