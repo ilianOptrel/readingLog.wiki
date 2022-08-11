@@ -6,6 +6,8 @@
    - Build from the environment up
    - Keep secrets and configuration out of version control
    - Be conservative in changing the default folder structure
+- [ ] Linux Foundation: [Kedro](https://kedro.readthedocs.io/en/stable/introduction/introduction.html)
+- [ ] Cloudbees: [YAML(https://www.cloudbees.com/blog/yaml-tutorial-everything-you-need-get-started)
 - [ ] [Twelve-Factor App](https://12factor.net/)
 - [ ] [MLOps](https://ml-ops.org/)
 
