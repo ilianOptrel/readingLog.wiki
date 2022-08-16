@@ -38,8 +38,16 @@
    - Does this workflow scale with team size?
    - Is it easy to undo mistakes and errors with this workflow?
    - Does this workflow impose any new unnecessary cognitive overhead to the team?
-- [ ] Atlassian: [Centralized Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+- [x] Atlassian: [Centralized Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
    - The central repository represents the official project, so its commit history should be treated as sacred and immutable.
+   - Pushing to the central repo:
+   ```
+   git pull --rebase origin main
+   git rebase --continue
+   git rebase --abort
+   git push origin main
+   ```
+   - Git rebase: move all of your commits to the tip of the main branch after synchronising it with the changes from the central repository
 - [ ] Atlassian: [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 - [ ] Atlassian: [Legacy: Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 - [ ] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
