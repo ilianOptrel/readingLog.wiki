@@ -45,3 +45,6 @@
 - [ ] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
 - [ ] Atlassian: [DevOps Best Practices](https://www.atlassian.com/devops/what-is-devops/devops-best-practices)
 - [ ] Atlassian: [Continuous Delivery](https://www.atlassian.com/continuous-delivery)
+
+# Agile
+- [ ] Atlassian: [What is agile?](https://www.atlassian.com/agile)
