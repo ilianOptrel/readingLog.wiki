@@ -33,7 +33,12 @@
    - don't print in functions
    - don't hardcode values in functions -> makes them single-purpose
 
-# Version Control
+# Git Workflows:
+- Important Questions: 
+   - Does this workflow scale with team size?
+   - Is it easy to undo mistakes and errors with this workflow?
+   - Does this workflow impose any new unnecessary cognitive overhead to the team?
+- [ ] Atlassian: [Centralized Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 - [ ] Atlassian: [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 - [ ] Atlassian: [Legacy: Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 - [ ] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
