@@ -39,6 +39,7 @@
    - Is it easy to undo mistakes and errors with this workflow?
    - Does this workflow impose any new unnecessary cognitive overhead to the team?
 - [ ] Atlassian: [Centralized Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+   - The central repository represents the official project, so its commit history should be treated as sacred and immutable.
 - [ ] Atlassian: [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 - [ ] Atlassian: [Legacy: Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 - [ ] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
