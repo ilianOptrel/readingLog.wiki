@@ -18,11 +18,18 @@ kedro new
 ```
 - a project folder gets generated automatically
 
-# Init git repo
+# Add version control
+- Init git repo (has to be initialized, even if there is already a .gitignore)
 ```
 cd kedro-project
 git init
 git add *
 git commit -m "Initial commit"
 ```
-- has to be initialized, even if there is already a .gitignore
+- Create remote repo
+   - same name, no readme
+- Push to origin
+```
+git remote set-url origin https://github.com/<username>/<repo-name>.git
+git push
+```
