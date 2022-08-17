@@ -31,5 +31,5 @@ git commit -m "Initial commit"
 - Push to origin
 ```
 git remote set-url origin https://github.com/<username>/<repo-name>.git
-git push
+git push origin master
 ```
