@@ -1,24 +1,23 @@
-# New Kedro Project
-Kedro [Standard Development Workflow](https://kedro.readthedocs.io/en/stable/tutorial/spaceflights_tutorial.html#kedro-project-development-workflow)
+Following the Kedro [Standard Development Workflow](https://kedro.readthedocs.io/en/stable/tutorial/spaceflights_tutorial.html#kedro-project-development-workflow).
 
-## 1. Set up the project template
+# 1. Set up the project template
 
-### Install prerequisites
+## Install prerequisites
 - git
 - conda
 
-### Project directory
+## Project directory
 ```
 cd ~/
 mkdir python_projects
 cd python_projects
 ```
-### Create virtual environment
+## Create virtual environment
 ```
 conda create --name kedro-environment python=3.7 -y
 conda activate kedro-environment
 ```
-### Run kedro
+## Run kedro
 ```
 pip install kedro
 kedro info
@@ -26,12 +25,12 @@ kedro new
 ```
 - a project folder gets generated automatically
 
-### Set up environment
+## Set up environment
 ```
 pip install -r src/requirements.txt
 ```
 
-### Set up version control
+## Set up version control
 - Init git repo (has to be initialized, even if there is already a .gitignore)
 ```
 cd kedro-project
@@ -47,12 +46,23 @@ git remote set-url origin https://github.com/<username>/<repo-name>.git
 git push origin master
 ```
 
-### Set up configuration
+## Set up configuration
 - delete `conf/base/logging.yml` in order to use kedro's built-in logging config
 - add credentials
 
-## 2. Set up the data
-- asdf
+# 2. Set up the data
+- Copy the data into the corresponding folder (e.g. `data/01_raw/`)
+- Add the required dependencies to the `src/requirements.txt` file
+```
+kedro[pandas.CSVDataSet, pandas.ExcelDataSet, pandas.ParquetDataSet]
+```
+- Test
+```
+kedro ipython
+companies = catalog.load("companies")
+companies.head()
+exit()
+```
 
 ## 3. Create the pipeline
 - asdf
