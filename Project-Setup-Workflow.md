@@ -63,6 +63,10 @@ companies = catalog.load("companies")
 companies.head()
 exit()
 ```
+- Troubleshooting
+   - In case of `NameError: name 'catalog' is not defined` or
+   - `WARNING  Kedro extension was registered but couldn't find a Kedro project. Make sure you run '%reload_kedro <path_to_kedro_project>'.`
+   - run `%reload_kedro  C:\Users\ilja\python_projects\maque-simulator`
 
 ## 3. Create the pipeline
 - asdf
