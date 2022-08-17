@@ -1,27 +1,37 @@
 # New Kedro Project
 Look at this [guide](https://kedro.readthedocs.io/en/stable/tutorial/spaceflights_tutorial.html#kedro-project-development-workflow) from Kedro.
 
-## Install prerequisites
+## 1. Set up the project template
+
+### Install prerequisites
 - git
 - conda
 
-## Create & goto Projects directory
+### Project directory
 ```
 cd ~/
 mkdir python_projects
 cd python_projects
 ```
-## Create virtual environment, install & run kedro
+### Create virtual environment
 ```
 conda create --name kedro-environment python=3.7 -y
 conda activate kedro-environment
+```
+### Run kedro
+```
 pip install kedro
 kedro info
 kedro new
 ```
 - a project folder gets generated automatically
 
-## Add version control
+### Set up environment
+```
+pip install -r src/requirements.txt
+```
+
+### Set up version control
 - Init git repo (has to be initialized, even if there is already a .gitignore)
 ```
 cd kedro-project
@@ -36,8 +46,19 @@ git commit -m "Initial commit"
 git remote set-url origin https://github.com/<username>/<repo-name>.git
 git push origin master
 ```
-## set up environment
-- run `pip install -r src/requirements.txt`
+
+### Set up configuration
+- delete `conf/base/logging.yml` in order to use kedro's built-in logging config
+- add credentials
+
+## 2. Set up the data
+- asdf
+
+## 3. Create the pipeline
+- asdf
+
+## 4. Package the project 
+- adf
 
 ## Manage dependencies
 - Location
