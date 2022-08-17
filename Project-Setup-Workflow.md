@@ -37,5 +37,9 @@ git push origin master
 ```
 
 ## Manage dependencies
-- pip: `src/requirements.txt`
-- conda: `src/environment.yml` (needs to be created)
+- Location
+   - pip dependencies: `src/requirements.txt`
+   - conda dependencies: `src/environment.yml` (needs to be created)
+- Add dependencies:
+   - add to `requirements.txt`
+   - run `pip install -r src/reqirements.txt`
