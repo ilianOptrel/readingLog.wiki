@@ -26,7 +26,7 @@ kedro new
 ```
 cd kedro-project
 git init
-git add *
+git add .
 git commit -m "Initial commit"
 ```
 - Create remote repo
