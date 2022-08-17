@@ -1,5 +1,5 @@
 # New Kedro Project
-Look at this [guide](https://kedro.readthedocs.io/en/stable/tutorial/spaceflights_tutorial.html#kedro-project-development-workflow) from Kedro.
+Kedro [Standard Development Workflow](https://kedro.readthedocs.io/en/stable/tutorial/spaceflights_tutorial.html#kedro-project-development-workflow)
 
 ## 1. Set up the project template
 
