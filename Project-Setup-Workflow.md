@@ -1,4 +1,5 @@
 # New Kedro Project
+Look at this [guide](https://kedro.readthedocs.io/en/stable/tutorial/spaceflights_tutorial.html#kedro-project-development-workflow) from Kedro.
 
 ## Install prerequisites
 - git
