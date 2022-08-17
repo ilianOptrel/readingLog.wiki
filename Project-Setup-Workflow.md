@@ -1,14 +1,16 @@
-# Install prerequisites
+# New Kedro Project
+
+## Install prerequisites
 - git
 - conda
 
-# Create & goto Projects directory
+## Create & goto Projects directory
 ```
 cd ~/
 mkdir python_projects
 cd python_projects
 ```
-# Create virtual environment, install & run kedro
+## Create virtual environment, install & run kedro
 ```
 conda create --name kedro-environment python=3.7 -y
 conda activate kedro-environment
@@ -18,7 +20,7 @@ kedro new
 ```
 - a project folder gets generated automatically
 
-# Add version control
+## Add version control
 - Init git repo (has to be initialized, even if there is already a .gitignore)
 ```
 cd kedro-project
@@ -33,3 +35,7 @@ git commit -m "Initial commit"
 git remote set-url origin https://github.com/<username>/<repo-name>.git
 git push origin master
 ```
+
+## Manage dependencies
+- pip: `src/requirements.txt`
+- conda: `src/environment.yml`
