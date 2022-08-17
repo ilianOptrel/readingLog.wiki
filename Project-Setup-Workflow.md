@@ -35,6 +35,8 @@ git commit -m "Initial commit"
 git remote set-url origin https://github.com/<username>/<repo-name>.git
 git push origin master
 ```
+## set up environment
+- run `pip install -r src/requirements.txt`
 
 ## Manage dependencies
 - Location
