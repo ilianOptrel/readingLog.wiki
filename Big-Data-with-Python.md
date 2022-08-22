@@ -55,4 +55,9 @@
    - DVC vs. MLflow
 - [ ] DVC: [Data Version Control](https://dvc.org/doc/use-cases/versioning-data-and-model-files/tutorial)
 - [x] Kedro: [Layered Data-engineering](https://kedro.readthedocs.io/en/stable/faq/faq.html#what-is-data-engineering-convention)
+   - [ ] [Introduction to Kedro training with Joel Schwarzmann](https://www.youtube.com/watch?v=NU7LmDZGb6E)
 - [x] Medium: [The importance of layered thinking in data engineering](https://towardsdatascience.com/the-importance-of-layered-thinking-in-data-engineering-a09f685edc71)
+- Alternatives to Kedro
+   - [ ] [MLflow](https://mlflow.org/)
+   - [ ] [dagster](https://dagster.io/)
+   - [ ] [Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/howto/set-up-database.html)
