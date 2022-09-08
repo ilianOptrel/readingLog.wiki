@@ -16,6 +16,13 @@
 - [ ] Towards Data Science: [10 intermediate topics](https://towardsdatascience.com/10-topics-python-intermediate-programmer-should-know-3c865e8533d6)
 - [x] Towards Data Science: [magic/dunder functions](https://towardsdatascience.com/how-to-write-awesome-python-classes-f2e1f05e51a9)
 
+# Python Tricks the Book by Dan Bader
+- [ ] 2.1 Assertions
+   - Internal self-checks declaring certain conditions as impossible in my code
+   - unrecoverable errors, not expected errors that user can correct
+   - should only be raised by bugs
+   - debugging aid, not for run-time errors
+
 # Python Documentation - Tutorial
 - asdf
 
