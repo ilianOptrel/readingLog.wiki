@@ -18,6 +18,8 @@
 
 # Object-oriented
 - [x] RealPython: [Providing Multiple Constructors in Your Python Classes](https://realpython.com/python-multiple-constructors/)
+   - `@classmethod`
+   - `@singledispatchmethod`
 - [x] PyData: James Powell - [Objectionable content](https://www.youtube.com/watch?v=1SHi1kriJI4)
    - Classmethods: Alternatives to `isinstanceof`-checks in init («init overloading»)
 ```python
