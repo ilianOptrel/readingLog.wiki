@@ -52,7 +52,7 @@ class Resistor:
 r = Resistor('xyz', 'taiyo', 10)
 r.resistor = -10
 ```
-
+- [ ] Raymond Hettinger:[Python's class development toolkit](https://www.youtube.com/watch?v=HTLu2DFOdTg)
 
 
 # Python Tricks the Book by Dan Bader
