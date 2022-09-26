@@ -26,11 +26,5 @@
 # Python Documentation - Tutorial
 - asdf
 
-# Real Python articles
-- asdf
-
 # PEP
 - asdf
-
-# Conda
-- adsf
