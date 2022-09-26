@@ -16,6 +16,45 @@
 - [ ] Towards Data Science: [10 intermediate topics](https://towardsdatascience.com/10-topics-python-intermediate-programmer-should-know-3c865e8533d6)
 - [x] Towards Data Science: [magic/dunder functions](https://towardsdatascience.com/how-to-write-awesome-python-classes-f2e1f05e51a9)
 
+# Object-oriented
+- [x] RealPython: [Providing Multiple Constructors in Your Python Classes](https://realpython.com/python-multiple-constructors/)
+- [x] PyData: James Powell - [Objectionable content](https://www.youtube.com/watch?v=1SHi1kriJI4)
+   - Classmethods: Alternatives to `isinstanceof`-checks in init («init overloading»)
+```python
+class Network:
+    def __init__(self, *resistors):
+        self.resistors = resistors
+
+    @classmethod
+    def from_file(cls, filename):
+        with open(filename) as f:
+            ...
+        return cls(...)
+
+net = Network.from_file('network.json')
+```
+   - Properties (don't do data validation in the init)
+```python
+class Resistor:
+    def __init__(self, number, manufacturer, resistance=10):
+        self.number, self.manufacturer, self.resistance = number, manufacturer, resistance
+
+   @property
+    def resistance(self)
+        return self._resistance
+
+    @resistance.setter
+    def resistance(self, value)
+        if value < 0: 
+            raise ValueError('resistor must be positive')
+        self._resistance = value
+
+r = Resistor('xyz', 'taiyo', 10)
+r.resistor = -10
+```
+
+
+
 # Python Tricks the Book by Dan Bader
 - [ ] 2.1 Assertions
    - Internal self-checks declaring certain conditions as impossible in my code
