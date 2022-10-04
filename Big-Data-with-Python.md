@@ -61,3 +61,6 @@
    - [ ] [MLflow](https://mlflow.org/)
    - [ ] [dagster](https://dagster.io/)
    - [ ] [Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/howto/set-up-database.html)
+
+# Visualization
+- [ ] plotly: [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Basics.html)
