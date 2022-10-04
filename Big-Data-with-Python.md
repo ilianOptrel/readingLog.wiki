@@ -67,3 +67,4 @@
    - [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Basics.html)
    - [notebooks](https://github.com/jupyter-widgets/tutorial/tree/main/notebooks)
    - [displaying figures](https://plotly.com/python/renderers/)
+   - [how to create a plot without using express](https://plotly.com/python/ipython-notebook-tutorial/)
