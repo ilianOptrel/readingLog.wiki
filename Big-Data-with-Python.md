@@ -63,5 +63,7 @@
    - [ ] [Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/howto/set-up-database.html)
 
 # Visualization
-- [ ] plotly: [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Basics.html)
+- [ ] plotly
+   - [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Basics.html)
    - [notebooks](https://github.com/jupyter-widgets/tutorial/tree/main/notebooks)
+   - [displaying figures](https://plotly.com/python/renderers/)
