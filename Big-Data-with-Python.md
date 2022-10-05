@@ -62,9 +62,9 @@
    - [ ] [dagster](https://dagster.io/)
    - [ ] [Apache Airflow](https://airflow.apache.org/docs/apache-airflow/stable/howto/set-up-database.html)
 
-# Visualization
-- [ ] plotly
-   - [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Basics.html)
+# Visualization with Plotly
+- [Displaying figures](https://plotly.com/python/renderers/)
+   - The renderers framework is a generalization of the plotly.offline.iplot and plotly.offline.plot functions that were the recommended way to display figures prior to plotly.py version 4.
+- [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Basics.html)
    - [notebooks](https://github.com/jupyter-widgets/tutorial/tree/main/notebooks)
-   - [displaying figures](https://plotly.com/python/renderers/)
-   - [how to create a plot without using express](https://plotly.com/python/ipython-notebook-tutorial/)
+- [how to create a plot without using express](https://plotly.com/python/ipython-notebook-tutorial/)
