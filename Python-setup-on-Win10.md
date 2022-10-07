@@ -17,4 +17,3 @@ Successfully installed distlib-0.3.6 filelock-3.8.0 platformdirs-2.5.2 virtualen
 ```
 - Add `Scripts` folder to path
 - Install [virtualenvwrapper-win](https://pypi.org/project/virtualenvwrapper-win/)
-   - 
