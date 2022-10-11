@@ -68,3 +68,10 @@
 - [ipywidgets](https://ipywidgets.readthedocs.io/en/stable/examples/Widget%20Basics.html)
    - [notebooks](https://github.com/jupyter-widgets/tutorial/tree/main/notebooks)
 - [how to create a plot without using express](https://plotly.com/python/ipython-notebook-tutorial/)
+```python
+layout = go.Layout(title="Average Earnings for Graduates",
+                xaxis=dict(title='School'),
+                yaxis=dict(title='Salary (in thousands)'))
+
+fig = go.Figure(data=data, layout=layout)
+```
