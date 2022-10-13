@@ -77,5 +77,7 @@ fig = go.Figure(data=data, layout=layout)
 ```
 
 # ML with ScikitLearn
-- [ScikitLearn API](https://scikit-learn.org/stable/developers/develop.html)
+- [ ] [ScikitLearn API](https://scikit-learn.org/stable/developers/develop.html)
    - The main motivation to make a class compatible to the scikit-learn estimator interface: [GridSearchCV](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html) and [Pipeline](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline)
+- [ ] [User Guide: create your own scikit-learn estimator](https://sklearn-template.readthedocs.io/en/latest/user_guide.html#user-guide)
+- [Project Template](https://github.com/ilianOptrel/ScikitLearnTemplate) along with [QuickStart Guide](https://sklearn-template.readthedocs.io/en/latest/quick_start.html)
