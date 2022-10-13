@@ -75,3 +75,7 @@ layout = go.Layout(title="Average Earnings for Graduates",
 
 fig = go.Figure(data=data, layout=layout)
 ```
+
+# ML with ScikitLearn
+- [ScikitLearn API](https://scikit-learn.org/stable/developers/develop.html)
+   - The main motivation to make a class compatible to the scikit-learn estimator interface: [GridSearchCV](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html) and [Pipeline](https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html#sklearn.pipeline.Pipeline)
