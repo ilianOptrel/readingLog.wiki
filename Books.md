@@ -1,2 +1,3 @@
 - [ ] [Designing Data-Intensive Applications: The Big Ideas Behind Reliable, Scalable, and Maintainable Systems](https://www.amazon.com/-/de/dp/1449373321/ref=d_pd_sbs_sccl_2_3/141-8864443-5163031?pd_rd_w=yfiMO&content-id=amzn1.sym.3676f086-9496-4fd7-8490-77cf7f43f846&pf_rd_p=3676f086-9496-4fd7-8490-77cf7f43f846&pf_rd_r=8NRR2TMC5M0AVD7MDEJN&pd_rd_wg=LI5OI&pd_rd_r=e581f12b-85ba-457e-8c48-1e295b858f59&pd_rd_i=1449373321&psc=1)
 - [ ] [Patterns of Enterprise Application Architecture](https://www.amazon.com/Patterns-Enterprise-Application-Architecture-Martin/dp/0321127420)
+- [ ] [Refactoring](Refactoring: Improving the Design of Existing Code (Pearson Addison-Wesley Signature Series))
