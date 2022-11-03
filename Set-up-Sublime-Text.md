@@ -5,3 +5,6 @@
 
 # Commands (Command palette)
 - `vmen`: "Viev:Toggle Menu"
+
+# Projects
+- [Projects](https://www.sublimetext.com/docs/projects.html)
