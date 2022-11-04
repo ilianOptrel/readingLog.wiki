@@ -47,3 +47,40 @@ enum type_name {
   .
   .
 } object_names;
+- Example
+```c++
+enum colors_t {black, blue, green, cyan, red, purple, yellow, white};
+colors_t mycolor;
+mycolor = blue;
+if (mycolor == green) mycolor = red;
+```
+- values of enums are convertible to int
+- init value will be zero if not differently specified
+
+# Classes
+- Extension of Structs: can also contain functions
+```c++
+class class_name {
+  access_specifier_1:
+    member1;
+  access_specifier_2:
+    member2;
+  ...
+} object_names;
+```
+- Access specifiers are either `private`, `public` or `protected`
+- The **scope operator** (`::`) is used to define a member of a class outside the class itself.
+- Constructors
+```c++
+class Rectangle {
+    int width, height;
+  public:
+    Rectangle (int,int);
+    int area () {return (width*height);}
+};
+
+Rectangle::Rectangle (int a, int b) {
+  width = a;
+  height = b;
+}
+```
