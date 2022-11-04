@@ -1,5 +1,4 @@
 # Data Structures
-- Syntax
 ```c++
 struct type_name {
 member_type1 member_name1;
@@ -12,7 +11,6 @@ member_type3 member_name3;
 - don't use object names
 
 ## Pointers to structs
-- Syntax
 ```c++
 movies_t amovie;
 movies_t * pmovie;
@@ -49,13 +47,3 @@ enum type_name {
   .
   .
 } object_names;
-- Syntax
-```c++
-enum type_name {
-  value1,
-  value2,
-  value3,
-  .
-  .
-} object_names;
-```
