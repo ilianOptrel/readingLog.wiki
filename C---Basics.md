@@ -84,3 +84,6 @@ Rectangle::Rectangle (int a, int b) {
   height = b;
 }
 ```
+
+# State machines in C++
+- [ ] [State Machine Design in C++](https://www.codeproject.com/Articles/1087619/State-Machine-Design-in-Cplusplus-2)
