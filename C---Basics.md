@@ -87,3 +87,6 @@ Rectangle::Rectangle (int a, int b) {
 
 # State machines in C++
 - [ ] [State Machine Design in C++](https://www.codeproject.com/Articles/1087619/State-Machine-Design-in-Cplusplus-2)
+
+# Wording
+- `static`: To refer to a static member m of class T, two forms may be used: qualified name T::m or member access expression E.m or E->m, where E is an expression that evaluates to T or T* respectively.
