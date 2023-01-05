@@ -23,3 +23,14 @@
   },
 ]
 ```
+
+# Add repo to safe repos
+- open cmd
+- if git isn't in path, type whole path: `"C:\Users\ilja\AppData\Local\SublimeMerge\Git\cmd\git.exe"`
+- insert command copied from sublime merge cmd: `git config --global --add safe.directory "Q:/F_E/04_Infrastruktur_Projekte/4109_Roboglue 2/02_Software/Steuerung/Dev"`
+- remove `git`
+- replace single ticks with double ticks
+- final command:
+```
+Z:\>"C:\Users\ilja\AppData\Local\SublimeMerge\Git\cmd\git.exe" config --global --add safe.directory "%(prefix)///sr11e/daten/F_E/04_Infrastruktur_Projekte/4109_Roboglue 2/02_Software/Steuerung/Dev"
+```
