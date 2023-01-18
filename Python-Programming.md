@@ -56,6 +56,13 @@ r.resistor = -10
 ```
 - [ ] Raymond Hettinger:[Python's class development toolkit](https://www.youtube.com/watch?v=HTLu2DFOdTg)
 
+# Testing
+- [ ] RealPython: [Testing](https://realpython.com/python-testing/)
+- [ ] RealPython: [CLI Testing](https://realpython.com/python-cli-testing/)
+- [ ] RealPython: [Doctest](https://realpython.com/python-doctest/)
+
+# Continuous Integration
+- [ ] RealPython: [CI](https://realpython.com/python-continuous-integration/)
 
 # Python Tricks the Book by Dan Bader
 - [ ] 2.1 Assertions
@@ -68,4 +75,4 @@ r.resistor = -10
 - asdf
 
 # PEP
-- asdf
+- [ ] PEP257 [Docstring Conventions](https://peps.python.org/pep-0257/)
