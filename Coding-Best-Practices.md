@@ -56,6 +56,13 @@
 
 ## CI/CD
 - [ ] Martin Fowler: [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
+- [ ] RealPython: [CI](https://realpython.com/python-continuous-integration/)
+- [ ] Github: [CI/DC](https://resources.github.com/ci-cd/)
+
+# Testing
+- [x] RealPython: [Testing](https://realpython.com/python-testing/)
+- [ ] RealPython: [CLI Testing](https://realpython.com/python-cli-testing/)
+- [ ] RealPython: [Doctest](https://realpython.com/python-doctest/)
 
 # Agile
 - [ ] Atlassian: [What is agile?](https://www.atlassian.com/agile)
