@@ -54,5 +54,8 @@
 - [ ] Atlassian: [DevOps Best Practices](https://www.atlassian.com/devops/what-is-devops/devops-best-practices)
 - [ ] Atlassian: [Continuous Delivery](https://www.atlassian.com/continuous-delivery)
 
+## CI/CD
+- [ ] Martin Fowler[Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
+
 # Agile
 - [ ] Atlassian: [What is agile?](https://www.atlassian.com/agile)
