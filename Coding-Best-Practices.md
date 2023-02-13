@@ -55,7 +55,7 @@
 - [ ] Atlassian: [Continuous Delivery](https://www.atlassian.com/continuous-delivery)
 
 ## CI/CD
-- [ ] Martin Fowler[Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
+- [ ] Martin Fowler: [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
 
 # Agile
 - [ ] Atlassian: [What is agile?](https://www.atlassian.com/agile)
