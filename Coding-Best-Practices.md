@@ -61,6 +61,7 @@
 
 # Testing
 - [ ] James Shore: [Testing](http://www.jamesshore.com/v2/projects/lunch-and-learn)
+- [ ] Martin Fowler: [Testing Vocabulary](https://martinfowler.com/bliki/TestDouble.html)
 - [x] RealPython: [Testing](https://realpython.com/python-testing/)
 - [ ] RealPython: [CLI Testing](https://realpython.com/python-cli-testing/)
 - [ ] RealPython: [Doctest](https://realpython.com/python-doctest/)
