@@ -60,6 +60,7 @@
 - [ ] Github: [CI/DC](https://resources.github.com/ci-cd/)
 
 # Testing
+- [ ] James Shore: [Testing](http://www.jamesshore.com/v2/projects/lunch-and-learn)
 - [x] RealPython: [Testing](https://realpython.com/python-testing/)
 - [ ] RealPython: [CLI Testing](https://realpython.com/python-cli-testing/)
 - [ ] RealPython: [Doctest](https://realpython.com/python-doctest/)
