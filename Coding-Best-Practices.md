@@ -54,6 +54,19 @@
 - [ ] Atlassian: [DevOps Best Practices](https://www.atlassian.com/devops/what-is-devops/devops-best-practices)
 - [ ] Atlassian: [Continuous Delivery](https://www.atlassian.com/continuous-delivery)
 
+## DevOps
+- [x] Martin Fowler: [DevOpsCUlture](https://martinfowler.com/bliki/DevOpsCulture.html)
+   - DevOps culture blurs the line between the roles of developer and operations staff and may eventually eliminate the distinction. One common anti-pattern when introducing DevOps to an organization is to assign someone the role of 'DevOps' or to [call a team a 'DevOps team'](http://www.thoughtworks.com/radar/techniques/separate-devops-team).
+   - building quality into the development process: CD, Self-testing Code
+   - feedback: Production monitoring
+   - Automation: Testing, configuration, deployment
+- [ ] GitHub: [What is DevOps?](https://resources.github.com/devops/)
+- [ ] GitHub: [DevOps Fundamentals part 1](https://github.blog/2020-10-07-devops-definition/)
+- [ ] GitHub: [DevOps Fundamentals part 2](https://github.blog/2020-10-29-getting-started-with-devops-automation/)
+- [ ] GitHub: [DevOps Fundamentals part 3](https://github.blog/2020-12-03-the-evolving-role-of-operations-in-devops/)
+- [ ] GitHub: [Seven DevOps tips for faster App development](https://assets.ctfassets.net/wfutmusr1t3h/5cyb9QdPBHFKcA5INPodB5/3cfd11c247a87f4bf62ad03d1e3dc007/_downloads_GitHub-Top-7-tips-for-faster-application-development-with-DevOps.pdf)
+- [ ] Microsoft Azure: [Was ist DevOps?](https://azure.microsoft.com/de-de/resources/cloud-computing-dictionary/what-is-devops/)
+
 ## CI/CD
 - [x] Martin Fowler: [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
 - [ ] RealPython: [CI](https://realpython.com/python-continuous-integration/)
