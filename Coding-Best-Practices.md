@@ -55,12 +55,13 @@
 - [ ] Atlassian: [Continuous Delivery](https://www.atlassian.com/continuous-delivery)
 
 ## CI/CD
-- [ ] Martin Fowler: [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
+- [x] Martin Fowler: [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
 - [ ] RealPython: [CI](https://realpython.com/python-continuous-integration/)
 - [ ] Github: [CI/DC](https://resources.github.com/ci-cd/)
+- [ ] Martin Fowler: [Software Delivery Guide](https://martinfowler.com/delivery.html)
 
 # Testing
-- [ ] James Shore: [Testing](http://www.jamesshore.com/v2/projects/lunch-and-learn)
+- [ ] James Shore: [TDD](http://www.jamesshore.com/v2/projects/lunch-and-learn)
 - [ ] Martin Fowler: [Testing Vocabulary](https://martinfowler.com/bliki/TestDouble.html)
 - [x] RealPython: [Testing](https://realpython.com/python-testing/)
 - [ ] RealPython: [CLI Testing](https://realpython.com/python-cli-testing/)
