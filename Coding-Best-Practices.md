@@ -61,7 +61,9 @@
    - feedback: Production monitoring
    - Automation: Testing, configuration, deployment
 - [ ] GitHub: [What is DevOps?](https://resources.github.com/devops/)
-- [ ] GitHub: [DevOps Fundamentals part 1](https://github.blog/2020-10-07-devops-definition/)
+- [x] GitHub: [DevOps Fundamentals part 1](https://github.blog/2020-10-07-devops-definition/)
+   - While it’s tempting to immediately adopt a specific set of DevOps tools or a prescribed toolchain to try to shortcut your DevOps journey, choosing the right tooling for your organization is key to your success.
+   - Key concepts: Shared Ownership (no Silos), Workflow Automation (no institutional knowledge), Rapid Feedback (automated reporting and testing)
 - [ ] GitHub: [DevOps Fundamentals part 2](https://github.blog/2020-10-29-getting-started-with-devops-automation/)
 - [ ] GitHub: [DevOps Fundamentals part 3](https://github.blog/2020-12-03-the-evolving-role-of-operations-in-devops/)
 - [ ] GitHub: [Seven DevOps tips for faster App development](https://assets.ctfassets.net/wfutmusr1t3h/5cyb9QdPBHFKcA5INPodB5/3cfd11c247a87f4bf62ad03d1e3dc007/_downloads_GitHub-Top-7-tips-for-faster-application-development-with-DevOps.pdf)
