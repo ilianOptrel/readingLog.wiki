@@ -78,7 +78,8 @@
 # Testing
 - [ ] James Shore: [TDD](http://www.jamesshore.com/v2/projects/lunch-and-learn)
 - [x] James Shore: [Red-Green-Refactor](http://www.jamesshore.com/v2/blog/2005/red-green-refactor)
-- [ ] Martin Fowler: [Testing Vocabulary](https://martinfowler.com/bliki/TestDouble.html)
+- [x] Martin Fowler: [Testing Vocabulary](https://martinfowler.com/bliki/TestDouble.html)
+- [ ] Martin Fowler: [Mocks aren't Stubs](https://martinfowler.com/articles/mocksArentStubs.html)
 - [x] RealPython: [Testing](https://realpython.com/python-testing/)
 - [ ] RealPython: [CLI Testing](https://realpython.com/python-cli-testing/)
 - [ ] RealPython: [Doctest](https://realpython.com/python-doctest/)
