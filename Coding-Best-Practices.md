@@ -84,6 +84,7 @@
 - [ ] RealPython: [CLI Testing](https://realpython.com/python-cli-testing/)
 - [ ] RealPython: [Doctest](https://realpython.com/python-doctest/)
 - [x] Michael Feathers: [Unit testing rules](https://www.artima.com/weblogs/viewpost.jsp?thread=126923)
+- [ ] Atlassian: [Automated Testing](https://www.atlassian.com/devops/devops-tools/test-automation)
 
 # Agile
 - [ ] Atlassian: [What is agile?](https://www.atlassian.com/agile)
