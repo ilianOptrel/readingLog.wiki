@@ -52,8 +52,7 @@
 - [ ] Atlassian: [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 - [ ] Atlassian: [Legacy: Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 - [ ] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
-- [ ] Atlassian: [DevOps Best Practices](https://www.atlassian.com/devops/what-is-devops/devops-best-practices)
-- [ ] Atlassian: [Continuous Delivery](https://www.atlassian.com/continuous-delivery)
+- [ ] Atlassian: [Branch Types in Bitbucket](https://support.atlassian.com/bitbucket-cloud/docs/branch-a-repository/#branching_model)
 
 ## DevOps
 - [x] Martin Fowler: [DevOpsCUlture](https://martinfowler.com/bliki/DevOpsCulture.html)
@@ -69,12 +68,14 @@
 - [ ] GitHub: [DevOps Fundamentals part 3](https://github.blog/2020-12-03-the-evolving-role-of-operations-in-devops/)
 - [ ] GitHub: [Seven DevOps tips for faster App development](https://assets.ctfassets.net/wfutmusr1t3h/5cyb9QdPBHFKcA5INPodB5/3cfd11c247a87f4bf62ad03d1e3dc007/_downloads_GitHub-Top-7-tips-for-faster-application-development-with-DevOps.pdf)
 - [ ] Microsoft Azure: [Was ist DevOps?](https://azure.microsoft.com/de-de/resources/cloud-computing-dictionary/what-is-devops/)
+- [ ] Atlassian: [DevOps Best Practices](https://www.atlassian.com/devops/what-is-devops/devops-best-practices)
 
 ## CI/CD
 - [x] Martin Fowler: [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
 - [ ] RealPython: [CI](https://realpython.com/python-continuous-integration/)
 - [ ] Github: [CI/DC](https://resources.github.com/ci-cd/)
 - [ ] Martin Fowler: [Software Delivery Guide](https://martinfowler.com/delivery.html)
+- [ ] Atlassian: [Continuous Delivery](https://www.atlassian.com/continuous-delivery)
 
 # Testing
 - [ ] James Shore: [TDD](http://www.jamesshore.com/v2/projects/lunch-and-learn)
