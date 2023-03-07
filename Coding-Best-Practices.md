@@ -48,10 +48,14 @@
    git push origin main
    ```
    - Git rebase: move all of your commits to the tip of the main branch after synchronising it with the changes from the central repository
-- [ ] Atlassian: [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
-- [ ] Atlassian: [Legacy: Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+- [x] Atlassian: [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+- [x] Atlassian: [Legacy: Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
+   - less popular than trunk-based workflows, as it's challenging to use with CI
+- [x] Atlassian: [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
+   - mainly for large open-source repos with untrusted 3rd-parties
 - [ ] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
-- [ ] Atlassian: [Branch Types in Bitbucket](https://support.atlassian.com/bitbucket-cloud/docs/branch-a-repository/#branching_model)
+- [x] Atlassian: [Branch Types in Bitbucket](https://support.atlassian.com/bitbucket-cloud/docs/branch-a-repository/#branching_model)
+   - `feature/`, `release/`, `bugfix/`, `hotfix/`
 - [ ] Martin Fowler: [Patterns for Managing Source Code Branches](https://martinfowler.com/articles/branching-patterns.html)
 
 
