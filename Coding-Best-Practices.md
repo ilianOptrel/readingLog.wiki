@@ -54,7 +54,7 @@
    - release-based workflow, good for CD
 - [x] Atlassian: [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
    - mainly for large open-source repos with untrusted 3rd-parties
-- [ ] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
+- [x] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
    - trunk-based development is a required practice of CI/CD.
    - Best pracitces: develop in small batches, feature flags, automated testing, code reviews, < 3 active branches, merge >= 1/day, no code freezes, build fast, execute immediately
 - [x] Atlassian: [Branch Types in Bitbucket](https://support.atlassian.com/bitbucket-cloud/docs/branch-a-repository/#branching_model)
