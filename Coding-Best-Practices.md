@@ -38,6 +38,7 @@
    - Does this workflow scale with team size?
    - Is it easy to undo mistakes and errors with this workflow?
    - Does this workflow impose any new unnecessary cognitive overhead to the team?
+- [ ] Martin Fowler: [Patterns for Managing Source Code Branches](https://martinfowler.com/articles/branching-patterns.html)
 - [x] Atlassian: [Centralized Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
    - The central repository represents the official project, so its commit history should be treated as sacred and immutable.
    - Pushing to the central repo:
