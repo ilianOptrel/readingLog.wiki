@@ -60,6 +60,7 @@
 - [x] Atlassian: [Branch Types in Bitbucket](https://support.atlassian.com/bitbucket-cloud/docs/branch-a-repository/#branching_model)
    - `feature/`, `release/`, `bugfix/`, `hotfix/`
 - [ ] Martin Fowler: [Patterns for Managing Source Code Branches](https://martinfowler.com/articles/branching-patterns.html)
+- [ ] Atlassian: [Feature Flags](https://www.atlassian.com/continuous-delivery/principles/feature-flags)
 
 
 ## DevOps
