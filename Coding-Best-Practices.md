@@ -55,6 +55,8 @@
 - [x] Atlassian: [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
    - mainly for large open-source repos with untrusted 3rd-parties
 - [ ] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
+   - trunk-based development is a required practice of CI/CD.
+   - Best pracitces: develop in small batches, feature flags, automated testing, code reviews, < 3 active branches, merge >= 1/day, no code freezes, build fast, execute immediately
 - [x] Atlassian: [Branch Types in Bitbucket](https://support.atlassian.com/bitbucket-cloud/docs/branch-a-repository/#branching_model)
    - `feature/`, `release/`, `bugfix/`, `hotfix/`
 - [ ] Martin Fowler: [Patterns for Managing Source Code Branches](https://martinfowler.com/articles/branching-patterns.html)
@@ -93,6 +95,7 @@
 - [ ] RealPython: [Doctest](https://realpython.com/python-doctest/)
 - [x] Michael Feathers: [Unit testing rules](https://www.artima.com/weblogs/viewpost.jsp?thread=126923)
 - [ ] Atlassian: [Automated Testing](https://www.atlassian.com/devops/devops-tools/test-automation)
+- [ ] Atlassian: [Types of Software Testing](https://www.atlassian.com/continuous-delivery/software-testing/types-of-software-testing)
 
 # Agile
 - [ ] Atlassian: [What is agile?](https://www.atlassian.com/agile)
