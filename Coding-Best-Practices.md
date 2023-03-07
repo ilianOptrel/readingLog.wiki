@@ -62,6 +62,9 @@
 - [ ] Martin Fowler: [Patterns for Managing Source Code Branches](https://martinfowler.com/articles/branching-patterns.html)
 - [ ] Atlassian: [Feature Flags](https://www.atlassian.com/continuous-delivery/principles/feature-flags)
 
+## Feature branches vs. CI
+- [ ] Steemit: [Feature Branches vs CI](https://steemit.com/programming/@dez1337/git-feature-branches-vs-continuous-integration-ci-improve-your-software-development)
+- [ ] Jillesvangurp: [Using feature branches effectively](https://www.jillesvangurp.com/blog/2011-07-16-using-git-and-feature-branches-effectively.html)
 
 ## DevOps
 - [x] Martin Fowler: [DevOpsCUlture](https://martinfowler.com/bliki/DevOpsCulture.html)
