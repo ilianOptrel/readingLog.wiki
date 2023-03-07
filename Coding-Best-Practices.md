@@ -51,6 +51,7 @@
 - [x] Atlassian: [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
 - [x] Atlassian: [Legacy: Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
    - less popular than trunk-based workflows, as it's challenging to use with CI
+   - release-based workflow, good for CD
 - [x] Atlassian: [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
    - mainly for large open-source repos with untrusted 3rd-parties
 - [ ] Atlassian: [Trunk-based Development](https://www.atlassian.com/continuous-delivery/continuous-integration/trunk-based-development)
