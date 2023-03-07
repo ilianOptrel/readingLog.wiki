@@ -34,7 +34,7 @@
    - don't hardcode values in functions -> makes them single-purpose
 
 # Git Workflows:
-- Important Questions: 
+- [x] Atlassian: [Git Workflows](https://www.atlassian.com/git/tutorials/comparing-workflows)
    - Does this workflow scale with team size?
    - Is it easy to undo mistakes and errors with this workflow?
    - Does this workflow impose any new unnecessary cognitive overhead to the team?
