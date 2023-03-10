@@ -1,0 +1,3 @@
+- Install VSCode
+- Install [PlatformIO Extension](https://platformio.org/install/ide?install=vscode)
+- Install [MinGW](https://code.visualstudio.com/docs/cpp/config-mingw)
