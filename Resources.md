@@ -1,1 +1,0 @@
-- [Dive into Python](https://diveintopython3.net/index.html)
