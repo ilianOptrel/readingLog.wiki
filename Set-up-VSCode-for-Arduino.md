@@ -10,3 +10,6 @@ gdb --version
 ```
 So don't use the `ucrt` prompt!
 - in order to have a run button in VSCode, install the "Code Runner" extension.
+
+## VSCode basics
+https://code.visualstudio.com/docs/editor/codebasics
