@@ -1,3 +1,6 @@
+# Building C Programs
+- [ ] Sticky Bits: [The C Build Process](https://blog.feabhas.com/2012/06/the-c-build-process/)
+
 # Data Structures
 ```c++
 struct type_name {
