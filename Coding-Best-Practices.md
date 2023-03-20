@@ -62,11 +62,11 @@
 - [ ] Martin Fowler: [Patterns for Managing Source Code Branches](https://martinfowler.com/articles/branching-patterns.html)
 - [ ] Atlassian: [Feature Flags](https://www.atlassian.com/continuous-delivery/principles/feature-flags)
 
-## Feature branches vs. CI
+# Feature branches vs. CI
 - [ ] Steemit: [Feature Branches vs CI](https://steemit.com/programming/@dez1337/git-feature-branches-vs-continuous-integration-ci-improve-your-software-development)
 - [ ] Jillesvangurp: [Using feature branches effectively](https://www.jillesvangurp.com/blog/2011-07-16-using-git-and-feature-branches-effectively.html)
 
-## DevOps
+# DevOps
 - [x] Martin Fowler: [DevOpsCUlture](https://martinfowler.com/bliki/DevOpsCulture.html)
    - DevOps culture blurs the line between the roles of developer and operations staff and may eventually eliminate the distinction. One common anti-pattern when introducing DevOps to an organization is to assign someone the role of 'DevOps' or to [call a team a 'DevOps team'](http://www.thoughtworks.com/radar/techniques/separate-devops-team).
    - building quality into the development process: CD, Self-testing Code
@@ -82,7 +82,7 @@
 - [ ] Microsoft Azure: [Was ist DevOps?](https://azure.microsoft.com/de-de/resources/cloud-computing-dictionary/what-is-devops/)
 - [ ] Atlassian: [DevOps Best Practices](https://www.atlassian.com/devops/what-is-devops/devops-best-practices)
 
-## CI/CD
+# CI/CD
 - [x] Martin Fowler: [Continuous Integration](https://martinfowler.com/articles/continuousIntegration.html)
 - [ ] RealPython: [CI](https://realpython.com/python-continuous-integration/)
 - [ ] Github: [CI/DC](https://resources.github.com/ci-cd/)
