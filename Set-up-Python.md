@@ -1,3 +1,26 @@
+# Ubuntu 22.04
+- Python3 is per default installed on Ubuntu
+- [Install `python-is-python3`](https://wiki.ubuntuusers.de/Python/#Python3-als-als-python-aufrufen) (not mandatory): In order to call python3 as python, run: `sudo apt install python-is-python3`.
+- If necessary install pip: `sudo apt install python3-pip`
+- [Install `pipx`](https://pypi.org/project/pipx/):
+```bash
+python3 -m pip install --user pipx
+python3 -m pipx ensurepath
+```
+- Install `venv`: `sudo apt install python3.10-venv`
+- [Install virtualenv](https://virtualenv.pypa.io/en/latest/installation.html) with pipx: `pipx install virtualenv`
+- [Install virtualenvwrapper](https://virtualenvwrapper.readthedocs.io/en/latest/install.html): 
+```bash
+pip install virtualenvwrapper
+export WORKON_HOME=$HOME/.virtualenvs
+export PROJECT_HOME=$HOME/dev
+source .local/bin/virtualenvwrapper.sh
+```
+
+
+
+# Windows 10
+
 - Install Python
 - Intallation path: 
 ```
